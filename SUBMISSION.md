@@ -49,7 +49,7 @@ or the dashboard key page. If a live number is not measured yet, say "fixture be
 | Track | Indie |
 | Coding agents | Claude Code; DeepSeek via Freebuff (see `DISCLOSURE.md`). Add any other tool you actually used. |
 | Nexus model option | Fill in what your registered Nexus account actually used. |
-| Public repository | Not created yet. The owner creates it and pushes; nothing here does. |
+| Public repository | https://github.com/kimbolt1109/axeloop |
 
 ## Nexus proof note (private field) - template
 
