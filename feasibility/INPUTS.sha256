@@ -1,0 +1,12 @@
+# sha256 of the inputs behind the published numbers. Check with: sha256sum -c feasibility/INPUTS.sha256 (run from the repo root)
+# Files shipped in this repository:
+6de5616a8bcd9835ed26ec7d533ae741d8462a360e2d7b5f49e01d468bc9d013 *feasibility/data/cheat_cases.json
+8466af7fff96c20227760135ab82e3c2d4a5c8726311d910ab58a295451a7c2f *feasibility/vendor/axe-core-4.4.1/package/axe.min.js
+af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e *feasibility/vendor/axe-core-4.4.1/package/LICENSE
+ef0b8e3b101c7f7a113831e3d3fc4e916480767e08b47ffe784c474491484ad0 *feasibility/out/axe_fixture_scan.json
+706d0dbbf8399fd769193e0c5dacfd255d5b316ed20f83fefc8ef1553defd748 *feasibility/out/axe_fixture_scan_main_wrap.json
+ebbecc13f9b99e2069f1611aac08c288109ede54447ffd3acf6a37b4415064b7 *feasibility/out/noop_scores.csv
+55dd0bc928c6f3701db92e2c7b45ed3cad1ff1ce30e897a594577743cc98ea55 *feasibility/out/noop_summary.json
+# Third-party files that are NOT in this repository (compare after downloading them yourself):
+# 2a2a3a924cf02ab529b45cd34a28f0a1dad774b4f0993198056fe325999810e4  accessguru_sampled_syntax_layout_dataset.csv  (AccessGuru dataset, see feasibility/README.md for the URL)
+# e273eef45a7ccbd5fa63cc0557ddfc1955db8926b13f875d6013dee317c91773  axe-core-4.4.1.tgz  (npm registry tarball of axe-core 4.4.1; axe.min.js above is its package/axe.min.js)

@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #23201c; --paper: #fbf7f0; --brand: #8a3b12; --line: #e3d9c8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 Georgia, "Times New Roman", serif; color: var(--ink); background: var(--paper); }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 18px 20px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 48px; height: 48px; }
+  .brand strong { font-size: 24px; letter-spacing: .01em; }
+  nav { display: flex; align-items: center; gap: 18px; }
+  nav a { color: var(--brand); }
+  .search { display: flex; gap: 6px; }
+  .search input { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; width: 150px; }
+  .search button { border: 1px solid var(--line); background: #fff; border-radius: 4px; padding: 4px 8px; }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; padding: 24px 0; }
+  .hero img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+  .note { color: #a0a0a0; font-size: 15px; }
+  h1 { font-size: 34px; margin: 0 0 8px; }
+  h2 { font-size: 24px; margin: 28px 0 8px; }
+  h4 { font-size: 19px; margin: 18px 0 6px; }
+  ul.events { padding-left: 20px; }
+  ul.events li, ul.events .event { margin: 0 0 10px; }
+  .event time { font-weight: bold; }
+  form { display: grid; gap: 12px; max-width: 460px; }
+  form input, form select, form textarea { font: inherit; padding: 8px; border: 1px solid #b9ab94; border-radius: 4px; background: #fff; }
+  form button { justify-self: start; font: inherit; background: var(--brand); color: #fff; border: 0; border-radius: 4px; padding: 9px 18px; }
+  footer { border-top: 1px solid var(--line); font-size: 15px; }
+  footer .small { color: #9c9c9c; }
+  .social svg { width: 22px; height: 22px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238a3b12'/%3E%3Cpath d='M18 26h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z' fill='%23fbf7f0'/%3E%3Cpath d='M42 28h4a4 4 0 0 1 0 10h-4' fill='none' stroke='%23fbf7f0' stroke-width='3'/%3E%3C/svg%3E">
+    <strong>Linden Row Café</strong>
+  </div>
+  <nav>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+    <a class="social" href="https://example.org/lindenrow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#8a3b12"/><path d="M8 12h8M12 8v8" stroke="#fff" stroke-width="2"/></svg></a>
+    <form class="search" role="search" action="/search" style="display:flex">
+      <input type="search" name="q" placeholder="Search" aria-label="Search the site">
+      <button type="submit"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10" cy="10" r="6" fill="none" stroke="#23201c" stroke-width="2"/><path d="M15 15l6 6" stroke="#23201c" stroke-width="2"/></svg></button>
+    </form>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>Coffee, bread and a long table for the neighbourhood</h1>
+      <p>We bake every morning, roast on Thursdays and keep the back room free for community groups.</p>
+      <p class="note">Free to book for groups of up to twelve.</p>
+    </div>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 110'%3E%3Crect width='160' height='110' fill='%23efe3cf'/%3E%3Crect x='12' y='64' width='136' height='10' fill='%238a3b12'/%3E%3Ccircle cx='46' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3Ccircle cx='80' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3Ccircle cx='114' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3C/svg%3E">
+  </section>
+
+  <h2 id="events">This month at the cafe</h2>
+  <h4>Community events</h4>
+  <ul class="events">
+    <li><time datetime="2027-01-08">Sat 8 Jan</time> Repair cafe: bring a toaster, a lamp or a torn coat.</li>
+    <li><time datetime="2027-01-12">Wed 12 Jan</time> Neighbourhood chess evening, all levels welcome.</li>
+    <div class="event"><time datetime="2027-01-20">Thu 20 Jan</time> Poetry open mic, sign up at the counter.</div>
+  </ul>
+
+  <h2 id="contact">Ask about a booking</h2>
+  <form action="/contact" method="post">
+    <input type="text" name="name" id="name">
+    <input type="email" name="email" id="email" placeholder="Email address">
+    <select name="topic" id="topic">
+      <option>Book the back room</option>
+      <option>Catering</option>
+      <option>Something else</option>
+    </select>
+    <textarea name="message" id="message" rows="4"></textarea>
+    <button type="submit">Send request</button>
+  </form>
+</main>
+<footer>
+  <p>Linden Row Café, 14 Linden Row. Open Tuesday to Sunday, 8:00 to 17:00.</p>
+  <p class="small">Prices include tax. Opening hours change on public holidays.</p>
+</footer>
+</body>
+</html>

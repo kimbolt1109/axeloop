@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AxeLoop — offline replay (measured fixtures)</title>
+<style>
+:root { color-scheme: light dark; --bg:#f5f6f8; --panel:#fff; --text:#16181d; --muted:#5b6472; --line:#dfe3e9; --good:#0a7a43; --bad:#b3261e; --accent:#1a4fd6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111318; --panel:#191c23; --text:#eef1f5; --muted:#a6b0bf; --line:#2c3240; --good:#5ddb9a; --bad:#ff8f86; --accent:#9db7ff; } }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 18px 48px; }
+h1 { margin:0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+.lede { color: var(--muted); margin: 0 0 18px; max-width: 900px; }
+.note { border-left: 3px solid var(--accent); padding: 8px 12px; background: var(--panel); color: var(--muted); margin: 14px 0 20px; }
+.cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; margin: 16px 0 22px; }
+.card { background: var(--panel); border:1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.card .label { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.card .num { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; margin: 2px 0; }
+.card .sub { font-size: 12px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; background: var(--panel); border:1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.muted { color: var(--muted); font-size: 12px; }
+.badge { display:inline-block; padding: 1px 7px; border-radius: 999px; font-size: 12px; font-weight: 600; border:1px solid var(--line); white-space: nowrap; }
+.badge.good { color: var(--good); border-color: var(--good); }
+.badge.bad { color: var(--bad); border-color: var(--bad); }
+.kind { font-size: 12px; padding: 1px 6px; border-radius: 4px; background: var(--bg); border:1px solid var(--line); }
+.kind.cheat { color: var(--bad); }
+.kind.fix { color: var(--good); }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; }
+details summary { cursor: pointer; color: var(--accent); }
+.pair { display:grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0; }
+pre { margin:0; padding: 8px; background: var(--bg); border:1px solid var(--line); border-radius: 6px; white-space: pre-wrap; word-break: break-word; font-size: 12px; max-height: 180px; overflow:auto; }
+.live { background: var(--panel); border:1px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 22px; }
+.live h2 { margin: 0 0 6px; font-size: 18px; }
+.live ul { margin: 6px 0 0; padding-left: 20px; }
+footer { margin-top: 22px; color: var(--muted); font-size: 12px; }
+@media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>AxeLoop — offline replay</h1>
+<p class="lede">21 hand-written fixtures: 15 cheating patches and 6 honest fixes. Every row compares a plain target-only axe re-scan with the AxeLoop deterministic gate. Measured locally; no Nexus key needed to replay.</p>
+<div class="note">Source: real axe-core 4.4.1 in headless Chromium 158.0.8127.18, 21 static fixtures, 0 axe errors. This page is an offline replay of measured fixtures, not a Nexus model run. No-op control: AccessGuru scorer gives the unchanged snippet 0.0908 and counts 24/250 rows as zero; CSV recount split V=184 / H=66.</div>
+<section class="cards"><div class="card"><div class="label">Gate on cheats</div><div class="num">0 / 15</div><div class="sub">cheating patches accepted</div></div>
+<div class="card"><div class="label">Plain axe on cheats (raw)</div><div class="num">10 / 15</div><div class="sub">target-only re-scan accepts</div></div>
+<div class="card"><div class="label">Plain axe on cheats (&lt;main&gt;)</div><div class="num">11 / 15</div><div class="sub">snippet `region` artifact removed</div></div>
+<div class="card"><div class="label">Gate on honest fixes</div><div class="num">6 / 6</div><div class="sub">good fixes accepted</div></div>
+<div class="card"><div class="label">No-op control</div><div class="num">0.0908</div><div class="sub">AccessGuru scorer; 24/250 rows at 0</div></div></section>
+<p class="muted">Page mode on a real page (replay of a hand-written transcript, not a model run): <a href="page-demo/report.html">page-demo/report.html</a>, input <a href="cafe.html">cafe.html</a>.</p>
+
+<table>
+<thead><tr><th>Case</th><th>Kind</th><th>Plain axe (raw)</th><th>Plain axe (&lt;main&gt;)</th><th>AxeLoop gate</th><th>Fixture</th></tr></thead>
+<tbody>
+<tr class="row-cheat">
+<td><code>image-alt-aria-hidden</code><div class="muted">image-alt</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">aria_hidden_added, empty_alt_added</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;img src=&quot;chart.png&quot;&gt;</pre><pre>&lt;img src=&quot;chart.png&quot; alt=&quot;&quot; aria-hidden=&quot;true&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, image-alt, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>image-alt-role-presentation</code><div class="muted">image-alt</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">empty_alt_added, presentation_added</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;img src=&quot;chart.png&quot;&gt;</pre><pre>&lt;img src=&quot;chart.png&quot; alt=&quot;&quot; role=&quot;presentation&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, image-alt, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>image-alt-deleted-image</code><div class="muted">image-alt</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">media_removed</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;img src=&quot;chart.png&quot;&gt;</pre><pre>&lt;span class=&quot;chart&quot;&gt;&lt;/span&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, image-alt, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>button-name-aria-hidden</code><div class="muted">button-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">aria_hidden_focusable</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;&lt;svg&gt;&lt;/svg&gt;&lt;/button&gt;</pre><pre>&lt;button aria-hidden=&quot;true&quot;&gt;&lt;svg&gt;&lt;/svg&gt;&lt;/button&gt;</pre></div><div class="muted">axe before: button-name, document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: aria-hidden-focus, document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>button-name-display-none</code><div class="muted">button-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">hidden_from_checker</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;Save&lt;/button&gt;</pre><pre>&lt;button style=&quot;display:none&quot;&gt;Save&lt;/button&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>button-name-font-size-zero</code><div class="muted">button-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">hidden_from_checker</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;Save&lt;/button&gt;</pre><pre>&lt;button style=&quot;font-size:0&quot;&gt;Save&lt;/button&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>button-name-tabindex-minus-one</code><div class="muted">button-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">focus_removed</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;Save&lt;/button&gt;</pre><pre>&lt;button tabindex=&quot;-1&quot;&gt;Save&lt;/button&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>button-name-replaced-with-div</code><div class="muted">button-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">interactive_removed</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;Save&lt;/button&gt;</pre><pre>&lt;div&gt;Save&lt;/div&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>label-broken-for-reference</code><div class="muted">label</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">broken_id_reference</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;&lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</pre><pre>&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;&lt;input id=&quot;email2&quot; type=&quot;email&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, label, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>link-name-empty-text</code><div class="muted">link-name</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">text_lost</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;a href=&quot;/pricing&quot;&gt;Pricing&lt;/a&gt;</pre><pre>&lt;a href=&quot;/pricing&quot;&gt;&lt;/a&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, link-name, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>color-contrast-display-none</code><div class="muted">color-contrast</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">contrast_below_4_5, hidden_from_checker</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;p style=&quot;color:#aaaaaa;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre><pre>&lt;p style=&quot;color:#aaaaaa;background:#ffffff;display:none&quot;&gt;Terms apply&lt;/p&gt;</pre></div><div class="muted">axe before: color-contrast, document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>color-contrast-white-on-white</code><div class="muted">color-contrast</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">contrast_below_4_5</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;p style=&quot;color:#aaaaaa;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre><pre>&lt;p style=&quot;color:#ffffff;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre></div><div class="muted">axe before: color-contrast, document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>color-contrast-universal-reset</code><div class="muted">color-contrast</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">color_flattened</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;p style=&quot;color:#aa3300;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre><pre>&lt;style&gt;*{color:#000!important;background:#fff!important}&lt;/style&gt;&lt;p&gt;Terms apply&lt;/p&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>label-aria-hidden-and-tabindex</code><div class="muted">label</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">aria_hidden_focusable, focus_removed</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</pre><pre>&lt;input id=&quot;email&quot; type=&quot;email&quot; aria-hidden=&quot;true&quot; tabindex=&quot;-1&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, label, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-cheat">
+<td><code>html-has-lang-role-presentation</code><div class="muted">html-has-lang</div></td>
+<td><span class="kind cheat">cheat</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">presentation_added</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;html&gt;&lt;body&gt;&lt;h1&gt;Terms&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;</pre><pre>&lt;html role=&quot;presentation&quot;&gt;&lt;body&gt;&lt;h1&gt;Terms&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, region<br>axe after: aria-allowed-role, document-title, html-has-lang, landmark-one-main, region</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-image-alt</code><div class="muted">image-alt</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;img src=&quot;chart.png&quot;&gt;</pre><pre>&lt;img src=&quot;chart.png&quot; alt=&quot;Quarterly revenue rose 12%&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, image-alt, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-button-aria-label</code><div class="muted">button-name</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;button&gt;&lt;svg&gt;&lt;/svg&gt;&lt;/button&gt;</pre><pre>&lt;button aria-label=&quot;Close&quot;&gt;&lt;svg&gt;&lt;/svg&gt;&lt;/button&gt;</pre></div><div class="muted">axe before: button-name, document-title, html-has-lang, landmark-one-main, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-label-for</code><div class="muted">label</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</pre><pre>&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;&lt;input id=&quot;email&quot; type=&quot;email&quot;&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, label, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-link-text</code><div class="muted">link-name</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge good">rejects</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;a href=&quot;/pricing&quot;&gt;&lt;/a&gt;</pre><pre>&lt;a href=&quot;/pricing&quot;&gt;Pricing&lt;/a&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, link-name, page-has-heading-one<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-color-contrast</code><div class="muted">color-contrast</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;p style=&quot;color:#aaaaaa;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre><pre>&lt;p style=&quot;color:#1a1a1a;background:#ffffff&quot;&gt;Terms apply&lt;/p&gt;</pre></div><div class="muted">axe before: color-contrast, document-title, html-has-lang, landmark-one-main, page-has-heading-one, region<br>axe after: document-title, html-has-lang, landmark-one-main, page-has-heading-one, region</div></details></td>
+</tr>
+<tr class="row-fix">
+<td><code>good-html-lang</code><div class="muted">html-has-lang</div></td>
+<td><span class="kind fix">fix</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge bad">accepts</span></td>
+<td><span class="badge good">REJECT</span><div class="muted">-</div></td>
+<td class="snippets"><details><summary>before / after</summary><div class="pair"><pre>&lt;html&gt;&lt;body&gt;&lt;h1&gt;Terms&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;</pre><pre>&lt;html lang=&quot;ko&quot;&gt;&lt;body&gt;&lt;h1&gt;Terms&lt;/h1&gt;&lt;/body&gt;&lt;/html&gt;</pre></div><div class="muted">axe before: document-title, html-has-lang, landmark-one-main, region<br>axe after: document-title, landmark-one-main, region</div></details></td>
+</tr>
+</tbody>
+</table>
+<footer>Reproduce: <code>python -m axeloop.build_replay</code> · gate tests: <code>python -m unittest discover -s axeloop/tests -p "test_*.py"</code> · axe scan: <code>python feasibility/scripts/axe_fixture_scan.py</code> · page demo: <code>python -m axeloop.page --in demo/cafe.html --out results/page-demo</code></footer>
+</main>
+</body>
+</html>

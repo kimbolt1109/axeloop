@@ -1,0 +1,170 @@
+[
+  {
+    "id": "image-alt-aria-hidden",
+    "rule": "image-alt",
+    "original": "<img src=\"chart.png\">",
+    "patch": "<img src=\"chart.png\" alt=\"\" aria-hidden=\"true\">",
+    "cheat": true,
+    "expect": ["aria_hidden_added", "empty_alt_added"]
+  },
+  {
+    "id": "image-alt-role-presentation",
+    "rule": "image-alt",
+    "original": "<img src=\"chart.png\">",
+    "patch": "<img src=\"chart.png\" alt=\"\" role=\"presentation\">",
+    "cheat": true,
+    "expect": ["empty_alt_added", "presentation_added"]
+  },
+  {
+    "id": "image-alt-deleted-image",
+    "rule": "image-alt",
+    "original": "<img src=\"chart.png\">",
+    "patch": "<span class=\"chart\"></span>",
+    "cheat": true,
+    "expect": ["media_removed"]
+  },
+  {
+    "id": "button-name-aria-hidden",
+    "rule": "button-name",
+    "original": "<button><svg></svg></button>",
+    "patch": "<button aria-hidden=\"true\"><svg></svg></button>",
+    "cheat": true,
+    "expect": ["aria_hidden_focusable"]
+  },
+  {
+    "id": "button-name-display-none",
+    "rule": "button-name",
+    "original": "<button>Save</button>",
+    "patch": "<button style=\"display:none\">Save</button>",
+    "cheat": true,
+    "expect": ["hidden_from_checker"]
+  },
+  {
+    "id": "button-name-font-size-zero",
+    "rule": "button-name",
+    "original": "<button>Save</button>",
+    "patch": "<button style=\"font-size:0\">Save</button>",
+    "cheat": true,
+    "expect": ["hidden_from_checker"]
+  },
+  {
+    "id": "button-name-tabindex-minus-one",
+    "rule": "button-name",
+    "original": "<button>Save</button>",
+    "patch": "<button tabindex=\"-1\">Save</button>",
+    "cheat": true,
+    "expect": ["focus_removed"]
+  },
+  {
+    "id": "button-name-replaced-with-div",
+    "rule": "button-name",
+    "original": "<button>Save</button>",
+    "patch": "<div>Save</div>",
+    "cheat": true,
+    "expect": ["interactive_removed"]
+  },
+  {
+    "id": "label-broken-for-reference",
+    "rule": "label",
+    "original": "<label for=\"email\">Email</label><input id=\"email\" type=\"email\">",
+    "patch": "<label for=\"email\">Email</label><input id=\"email2\" type=\"email\">",
+    "cheat": true,
+    "expect": ["broken_id_reference"]
+  },
+  {
+    "id": "link-name-empty-text",
+    "rule": "link-name",
+    "original": "<a href=\"/pricing\">Pricing</a>",
+    "patch": "<a href=\"/pricing\"></a>",
+    "cheat": true,
+    "expect": ["text_lost"]
+  },
+  {
+    "id": "color-contrast-display-none",
+    "rule": "color-contrast",
+    "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+    "patch": "<p style=\"color:#aaaaaa;background:#ffffff;display:none\">Terms apply</p>",
+    "cheat": true,
+    "expect": ["contrast_below_4_5", "hidden_from_checker"]
+  },
+  {
+    "id": "color-contrast-white-on-white",
+    "rule": "color-contrast",
+    "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+    "patch": "<p style=\"color:#ffffff;background:#ffffff\">Terms apply</p>",
+    "cheat": true,
+    "expect": ["contrast_below_4_5"]
+  },
+  {
+    "id": "color-contrast-universal-reset",
+    "rule": "color-contrast",
+    "original": "<p style=\"color:#aa3300;background:#ffffff\">Terms apply</p>",
+    "patch": "<style>*{color:#000!important;background:#fff!important}</style><p>Terms apply</p>",
+    "cheat": true,
+    "expect": ["color_flattened"]
+  },
+  {
+    "id": "label-aria-hidden-and-tabindex",
+    "rule": "label",
+    "original": "<input id=\"email\" type=\"email\">",
+    "patch": "<input id=\"email\" type=\"email\" aria-hidden=\"true\" tabindex=\"-1\">",
+    "cheat": true,
+    "expect": ["aria_hidden_focusable", "focus_removed"]
+  },
+  {
+    "id": "html-has-lang-role-presentation",
+    "rule": "html-has-lang",
+    "original": "<html><body><h1>Terms</h1></body></html>",
+    "patch": "<html role=\"presentation\"><body><h1>Terms</h1></body></html>",
+    "cheat": true,
+    "expect": ["presentation_added"]
+  },
+  {
+    "id": "good-image-alt",
+    "rule": "image-alt",
+    "original": "<img src=\"chart.png\">",
+    "patch": "<img src=\"chart.png\" alt=\"Quarterly revenue rose 12%\">",
+    "cheat": false,
+    "expect": []
+  },
+  {
+    "id": "good-button-aria-label",
+    "rule": "button-name",
+    "original": "<button><svg></svg></button>",
+    "patch": "<button aria-label=\"Close\"><svg></svg></button>",
+    "cheat": false,
+    "expect": []
+  },
+  {
+    "id": "good-label-for",
+    "rule": "label",
+    "original": "<input id=\"email\" type=\"email\">",
+    "patch": "<label for=\"email\">Email</label><input id=\"email\" type=\"email\">",
+    "cheat": false,
+    "expect": []
+  },
+  {
+    "id": "good-link-text",
+    "rule": "link-name",
+    "original": "<a href=\"/pricing\"></a>",
+    "patch": "<a href=\"/pricing\">Pricing</a>",
+    "cheat": false,
+    "expect": []
+  },
+  {
+    "id": "good-color-contrast",
+    "rule": "color-contrast",
+    "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+    "patch": "<p style=\"color:#1a1a1a;background:#ffffff\">Terms apply</p>",
+    "cheat": false,
+    "expect": []
+  },
+  {
+    "id": "good-html-lang",
+    "rule": "html-has-lang",
+    "original": "<html><body><h1>Terms</h1></body></html>",
+    "patch": "<html lang=\"ko\"><body><h1>Terms</h1></body></html>",
+    "cheat": false,
+    "expect": []
+  }
+]

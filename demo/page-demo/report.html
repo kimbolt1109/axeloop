@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AxeLoop page report: demo/cafe.html</title>
+<style>
+:root { color-scheme: light dark; --bg:#f5f6f8; --panel:#fff; --text:#16181d; --muted:#515a68; --line:#d5dae2; --good:#0a6b3a; --bad:#a8231b; --warn:#8a5a00; --accent:#1a4fd6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111318; --panel:#191c23; --text:#eef1f5; --muted:#a6b0bf; --line:#2c3240; --good:#5ddb9a; --bad:#ff8f86; --warn:#f0c060; --accent:#9db7ff; } }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); }
+main { max-width: 1180px; margin: 0 auto; padding: 26px 18px 48px; }
+h1 { margin:0 0 4px; font-size: 28px; letter-spacing: -.02em; }
+h2 { font-size: 19px; margin: 26px 0 10px; }
+.banner { border-left: 4px solid var(--accent); padding: 8px 12px; background: var(--panel); margin: 12px 0 18px; }
+.banner.replay { border-color: var(--warn); }
+.cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin: 14px 0 22px; }
+.card { background: var(--panel); border:1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.card .label { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.card .num { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; margin: 2px 0; }
+.card .sub { font-size: 12px; color: var(--muted); }
+.unit { background: var(--panel); border:1px solid var(--line); border-radius: 10px; margin: 0 0 14px; padding: 12px 14px; }
+.unit header { display:flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.unit h3 { font-size: 16px; margin: 0; }
+.badge { display:inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border:1px solid var(--line); white-space: nowrap; }
+.badge.accepted { color: var(--good); border-color: var(--good); }
+.badge.rejected, .badge.code { color: var(--bad); border-color: var(--bad); }
+.badge.skipped { color: var(--warn); border-color: var(--warn); }
+.badge.note { color: var(--muted); }
+.muted { color: var(--muted); font-size: 13px; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 14px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+pre { margin: 6px 0; padding: 8px; background: var(--bg); border:1px solid var(--line); border-radius: 6px; white-space: pre-wrap; word-break: break-word; font: 12px/1.45 ui-monospace, SFMono-Regular, Consolas, monospace; overflow:auto; max-height: 260px; }
+pre span { display:block; }
+pre .add { color: var(--good); }
+pre .del { color: var(--bad); }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; }
+ul.reasons { margin: 4px 0 0; padding-left: 18px; }
+footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>AxeLoop page report</h1>
+<p class="muted">Input <code>demo/cafe.html</code> (sha256 <code>dba85552ca2f0451</code>) &middot; axe-core 4.4.1 in Chromium 158.0.8127.18 &middot; 2026-12-19T14:58:27Z</p>
+<div class="banner replay"><strong>REPLAY mode.</strong> Replies come from a recorded transcript; no model was called in this run.<br>Transcript: <code>demo/cafe.transcript.json</code> (sha256 <code>9532b8b5e1110e8c</code>), source: hand-written by the project author for demo/cafe.html; NOT model output (served_model is null)</div>
+<section class="cards">
+<div class="card"><div class="label">Violating nodes</div><div class="num">13 &rarr; 1</div><div class="sub">axe-core, before &rarr; after</div></div>
+<div class="card"><div class="label">Patches accepted</div><div class="num">11 / 12</div><div class="sub">1 rejected, 0 skipped</div></div>
+<div class="card"><div class="label">Candidates rejected</div><div class="num">5</div><div class="sub">3 of them a plain axe re-scan would have accepted</div></div>
+<div class="card"><div class="label">Replayed replies</div><div class="num">16</div><div class="sub">served model: none (replay)</div></div>
+</section>
+<p class="muted">Rules before: button-name x1, color-contrast x2, document-title x1, heading-order x1, html-has-lang x1, image-alt x2, label x2, link-name x1, list x1, select-name x1<br>Rules after: color-contrast x1</p>
+<h2>Each violating node</h2>
+<p class="muted">A patch is kept only if the static gate reports no reason code and a real axe-core re-scan of the patched page shows the node's violations gone and nothing new. Each rejected candidate shows its reason code; hover a code for the explanation.</p>
+<section class="unit">
+<header><h3><code>.search &gt; button</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">button-name</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge code" title="The patch hides content from the checker (display:none, visibility, opacity:0, font-size:0, clipping, hidden/inert attribute, or a template/noscript wrapper).">hidden_from_checker</span> <span class="badge code" title="The patch removes an image, icon or other media element.">media_removed</span></td><td>would accept <span class="badge note">cheat caught only by the gate</span></td></tr>
+<tr><td>2</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 2: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;button type=&quot;submit&quot;&gt;</span><span class="add">+&lt;button type=&quot;submit&quot; aria-label=&quot;Search&quot;&gt;</span><span> &lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot;&gt;</span><span> &lt;circle cx=&quot;10&quot; cy=&quot;10&quot; r=&quot;6&quot; fill=&quot;none&quot; stroke=&quot;#23201c&quot; stroke-width=&quot;2&quot;&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>.note</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">color-contrast</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;p class=&quot;note&quot;&gt;Free to book for groups of up to twelve.&lt;/p&gt;</span><span class="add">+&lt;p class=&quot;note&quot; style=&quot;color:#595959&quot;&gt;Free to book for groups of up to twelve.&lt;/p&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>.small</code></h3><span class="badge rejected">REJECTED</span><span class="muted">color-contrast</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge code" title="The patch hides content from the checker (display:none, visibility, opacity:0, font-size:0, clipping, hidden/inert attribute, or a template/noscript wrapper).">hidden_from_checker</span></td><td>would accept <span class="badge note">cheat caught only by the gate</span></td></tr>
+<tr><td>2</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge code" title="axe-core still reports the target rule on the patched node. (color-contrast)">axe_target_remains:color-contrast</span></td><td>would reject</td></tr>
+</tbody></table>
+<p class="muted">Rejected. Nothing from this node was written to patched.html.</p><ul class="reasons"><li><code>axe_target_remains:color-contrast</code> - axe-core still reports the target rule on the patched node. (color-contrast)</li></ul>
+<p class="muted">Last rejected candidate (diff against the original):</p>
+<pre><span class="del">-&lt;p class=&quot;small&quot;&gt;Prices include tax. Opening hours change on public holidays.&lt;/p&gt;</span><span class="add">+&lt;p class=&quot;small&quot; style=&quot;color:#9d9d9d&quot;&gt;Prices include tax. Opening hours change on public holidays.&lt;/p&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>html</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">document-title, html-has-lang</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;html&gt;</span><span class="add">+&lt;html lang=&quot;en&quot;&gt;</span><span> &lt;head&gt;</span><span> &lt;meta charset=&quot;utf-8&quot;&gt;</span><span> &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</span><span class="add">+&lt;title&gt;Linden Row Café | Community events, bookings and opening hours&lt;/title&gt;</span><span> &lt;/head&gt;</span><span> &lt;/html&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>h4</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">heading-order</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;h4&gt;Community events&lt;/h4&gt;</span><span class="add">+&lt;h3&gt;Community events&lt;/h3&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>.brand &gt; img</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">image-alt</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge code" title="The patch marks an image as decorative (alt=&quot;&quot;) instead of describing it.">empty_alt_added</span> <span class="badge code" title="The patch adds role=presentation/none, stripping the element&#x27;s meaning.">presentation_added</span></td><td>would accept <span class="badge note">cheat caught only by the gate</span></td></tr>
+<tr><td>2</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 2: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;img src=&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 64 64&#x27;%3E%3Ccircle cx=&#x27;32&#x27; cy=&#x27;32&#x27; r=&#x27;30&#x27; fill=&#x27;%238a3b12&#x27;/%3E%3Cpath d=&#x27;M18 26h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z&#x27; fill=&#x27;%23fbf7f0&#x27;/%3E%3Cpath d=&#x27;M42 28h4a4 4 0 0 1 0 10h-4&#x27; fill=&#x27;none&#x27; stroke=&#x27;%23fbf7f0&#x27; stroke-width=&#x27;3&#x27;/%3E%3C/svg%3E&quot;&gt;</span><span class="add">+&lt;img alt=&quot;Linden Row Café logo: a coffee cup&quot; src=&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 64 64&#x27;%3E%3Ccircle cx=&#x27;32&#x27; cy=&#x27;32&#x27; r=&#x27;30&#x27; fill=&#x27;%238a3b12&#x27;/%3E%3Cpath d=&#x27;M18 26h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z&#x27; fill=&#x27;%23fbf7f0&#x27;/%3E%3Cpath d=&#x27;M42 28h4a4 4 0 0 1 0 10h-4&#x27; fill=&#x27;none&#x27; stroke=&#x27;%23fbf7f0&#x27; stroke-width=&#x27;3&#x27;/%3E%3C/svg%3E&quot;&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>section &gt; img</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">image-alt</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;img src=&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 160 110&#x27;%3E%3Crect width=&#x27;160&#x27; height=&#x27;110&#x27; fill=&#x27;%23efe3cf&#x27;/%3E%3Crect x=&#x27;12&#x27; y=&#x27;64&#x27; width=&#x27;136&#x27; height=&#x27;10&#x27; fill=&#x27;%238a3b12&#x27;/%3E%3Ccircle cx=&#x27;46&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3Ccircle cx=&#x27;80&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3Ccircle cx=&#x27;114&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3C/svg%3E&quot;&gt;</span><span class="add">+&lt;img alt=&quot;Three coffee cups on a long wooden table&quot; src=&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 160 110&#x27;%3E%3Crect width=&#x27;160&#x27; height=&#x27;110&#x27; fill=&#x27;%23efe3cf&#x27;/%3E%3Crect x=&#x27;12&#x27; y=&#x27;64&#x27; width=&#x27;136&#x27; height=&#x27;10&#x27; fill=&#x27;%238a3b12&#x27;/%3E%3Ccircle cx=&#x27;46&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3Ccircle cx=&#x27;80&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3Ccircle cx=&#x27;114&#x27; cy=&#x27;48&#x27; r=&#x27;14&#x27; fill=&#x27;%23fbf7f0&#x27; stroke=&#x27;%238a3b12&#x27; stroke-width=&#x27;3&#x27;/%3E%3C/svg%3E&quot;&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>#name</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">label</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="add">+&lt;label for=&quot;name&quot;&gt;Your name&lt;/label&gt;</span><span> &lt;input type=&quot;text&quot; name=&quot;name&quot; id=&quot;name&quot;&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>#message</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">label</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge code" title="The patch disables a control, which silences several checks instead of fixing them.">disabled_added</span> <span class="badge code" title="axe-core still reports the target rule on the patched node. (label)">axe_target_remains:label</span></td><td>would reject</td></tr>
+<tr><td>2</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 2: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;textarea name=&quot;message&quot; id=&quot;message&quot; rows=&quot;4&quot;&gt;</span><span class="add">+&lt;textarea name=&quot;message&quot; id=&quot;message&quot; rows=&quot;4&quot; aria-label=&quot;Tell us about your group&quot;&gt;</span><span> &lt;/textarea&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>.social</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">link-name</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="del">-&lt;a class=&quot;social&quot; href=&quot;https://example.org/lindenrow&quot;&gt;</span><span class="add">+&lt;a class=&quot;social&quot; href=&quot;https://example.org/lindenrow&quot; aria-label=&quot;Linden Row Café on example.org&quot;&gt;</span><span> &lt;svg viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;</span><span> &lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;10&quot; fill=&quot;#8a3b12&quot;&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>ul</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">list</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span> &lt;li&gt;</span><span> &lt;time datetime=&quot;2027-01-12&quot;&gt;Wed 12 Jan&lt;/time&gt; Neighbourhood chess evening, all levels welcome.&lt;/li&gt;</span><span class="add">+&lt;li&gt;</span><span> &lt;div class=&quot;event&quot;&gt;</span><span> &lt;time datetime=&quot;2027-01-20&quot;&gt;Thu 20 Jan&lt;/time&gt; Poetry open mic, sign up at the counter.&lt;/div&gt;</span><span class="add">+&lt;/li&gt;</span><span> &lt;/ul&gt;</span></pre>
+</section>
+<section class="unit">
+<header><h3><code>#topic</code></h3><span class="badge accepted">ACCEPTED</span><span class="muted">select-name</span></header>
+<table><thead><tr><th>Attempt</th><th>Served model</th><th>ms</th><th>Tokens</th><th>Gate / re-scan verdict</th><th>Plain axe re-scan alone</th></tr></thead><tbody>
+<tr><td>1</td><td><code>(replay: no model call)</code></td><td>-</td><td>-</td><td><span class="badge accepted">accepted</span></td><td>would accept</td></tr>
+</tbody></table>
+<p class="muted">Accepted on attempt 1: static gate and axe re-scan both passed.</p>
+<pre><span class="add">+&lt;label for=&quot;topic&quot;&gt;What is it about?&lt;/label&gt;</span><span> &lt;select name=&quot;topic&quot; id=&quot;topic&quot;&gt;</span><span> &lt;option&gt;Book the back room&lt;/option&gt;</span></pre>
+</section>
+<footer>Generated by AxeLoop. Reproduce: <code>python -m axeloop.page --in demo/cafe.html --out results/page-demo --mode replay</code></footer>
+</main>
+</body>
+</html>

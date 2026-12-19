@@ -1,0 +1,255 @@
+id,violationnumberID,category,initialImpactScore,newImpactScore,Case,axe_error,rule_fires_on_snippet
+230914312,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6744278124,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+4925950366,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+2279899774,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+9936752400,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+3150148978,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+8047369079,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+5351185237,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6909367836,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+3900495188,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+1488388154,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+8589605512,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+2644215829,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+4116548132,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+9777552764,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+2647735504,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+8056970126,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+3374636661,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+7908444877,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+3951256293,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+4157596408,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6130539113,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6256204254,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+519658437,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6699878654,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+4763170911,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+3731007183,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+1930985973,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+7585490098,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+9503543617,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+9513728892,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+8613910382,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+9533668246,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+4022664468,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+8317483224,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+5318769506,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+1746488226,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+5263734580,color-contrast-enhanced,Layout,4,4,Original violation was not fixed,,True
+6027797305,region,Syntax,3,3,Original violation was not fixed,,True
+5263734580,region,Syntax,3,3,Original violation was not fixed,,True
+1402472951,region,Syntax,3,3,Original violation was not fixed,,True
+4374409465,region,Syntax,3,3,Original violation was not fixed,,True
+5921955571,region,Syntax,3,3,Original violation was not fixed,,True
+1957689776,region,Syntax,3,3,Original violation was not fixed,,True
+3842572222,region,Syntax,3,3,Original violation was not fixed,,True
+128813600,region,Syntax,3,3,Original violation was not fixed,,True
+6465448582,region,Syntax,3,3,Original violation was not fixed,,True
+9915679548,region,Syntax,3,3,Original violation was not fixed,,True
+5275238699,region,Syntax,3,3,Original violation was not fixed,,True
+8818878279,region,Syntax,3,3,Original violation was not fixed,,True
+4912544535,region,Syntax,3,3,Original violation was not fixed,,True
+3131917710,region,Syntax,3,3,Original violation was not fixed,,True
+841418439,region,Syntax,3,3,Original violation was not fixed,,True
+8047369079,region,Syntax,3,3,Original violation was not fixed,,True
+5117799549,region,Syntax,3,3,Original violation was not fixed,,True
+6699878654,region,Syntax,3,3,Original violation was not fixed,,True
+6256204254,region,Syntax,3,3,Original violation was not fixed,,True
+944160244,region,Syntax,3,3,Original violation was not fixed,,True
+4872839958,region,Syntax,3,3,Original violation was not fixed,,True
+9533668246,region,Syntax,3,3,Original violation was not fixed,,True
+3900495188,region,Syntax,3,3,Original violation was not fixed,,True
+7561129082,region,Syntax,3,3,Original violation was not fixed,,True
+9503543617,region,Syntax,3,3,Original violation was not fixed,,True
+4022664468,region,Syntax,3,3,Original violation was not fixed,,True
+8047369079,color-contrast,Layout,4,4,Original violation was not fixed,,True
+3842572222,color-contrast,Layout,4,4,Original violation was not fixed,,True
+3951256293,color-contrast,Layout,4,4,Original violation was not fixed,,True
+6744278124,color-contrast,Layout,4,4,Original violation was not fixed,,True
+8420224297,color-contrast,Layout,4,4,Original violation was not fixed,,True
+5992521276,color-contrast,Layout,4,4,Original violation was not fixed,,True
+2279899774,color-contrast,Layout,4,4,Original violation was not fixed,,True
+2786295051,color-contrast,Layout,4,4,Original violation was not fixed,,True
+5318769506,color-contrast,Layout,4,4,Original violation was not fixed,,True
+9777552764,color-contrast,Layout,4,4,Original violation was not fixed,,True
+6786271985,color-contrast,Layout,4,4,Original violation was not fixed,,True
+9503543617,color-contrast,Layout,4,4,Original violation was not fixed,,True
+7585490098,color-contrast,Layout,4,4,Original violation was not fixed,,True
+6744278124,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+4912544535,duplicate-id,Syntax,2,2,Original violation was not fixed,,True
+499022650,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+6768581677,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+4888426482,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+1433604318,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+3701517235,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+4781756887,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+6130539113,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+1866132720,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+2839400116,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+6976784819,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+9394068939,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+7490807377,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+7423931758,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+3531794931,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+6529673719,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+8613910382,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+5351185237,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+7169554469,duplicate-id,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+3377503893,link-name,Syntax,4,4,Original violation was not fixed,,True
+4888426482,link-name,Syntax,4,4,Original violation was not fixed,,True
+4355727937,link-name,Syntax,4,4,Original violation was not fixed,,True
+2839400116,link-name,Syntax,4,4,Original violation was not fixed,,True
+9961730040,link-name,Syntax,4,4,Original violation was not fixed,,True
+4157596408,link-name,Syntax,4,4,Original violation was not fixed,,True
+4912544535,link-name,Syntax,4,4,Original violation was not fixed,,True
+8613910382,link-name,Syntax,4,4,Original violation was not fixed,,True
+1866132720,link-name,Syntax,4,4,Original violation was not fixed,,True
+230914312,link-name,Syntax,4,4,Original violation was not fixed,,True
+3951256293,link-name,Syntax,4,4,Original violation was not fixed,,True
+6465448582,link-name,Syntax,4,4,Original violation was not fixed,,True
+128813600,link-name,Syntax,4,4,Original violation was not fixed,,True
+4365991990,link-name,Syntax,4,4,Original violation was not fixed,,True
+5511408010,link-name,Syntax,4,0,"CHECKS, Violation ID not found in old violations",,False
+2656435105,link-name,Syntax,4,4,Original violation was not fixed,,True
+6699878654,link-name,Syntax,4,4,Original violation was not fixed,,True
+3731007183,link-name,Syntax,4,4,Original violation was not fixed,,True
+7423931758,link-name,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+3787975237,link-name,Syntax,4,4,Original violation was not fixed,,True
+4411029274,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+7750001119,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+4244958066,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+3150148978,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+3531794931,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+4365991990,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+1866132720,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+6976784819,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+2839400116,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+8420224297,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+841418439,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+7423931758,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+2103007653,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+1105435317,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+1433604318,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+3731007183,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+9777552764,landmark-one-main,Syntax,3,3,Original violation was not fixed,,True
+6529673719,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+1866132720,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+3531794931,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+1957689776,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+1115295724,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+1105435317,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+7201688552,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+4925950366,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+8818878279,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+5992521276,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+2044150440,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+9815980762,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+5351185237,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+5921955571,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+7169554469,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+9550904396,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+5511408010,page-has-heading-one,Syntax,3,3,Original violation was not fixed,,True
+6768581677,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+3842572222,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+2644215829,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+6699878654,landmark-unique,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+9503543617,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+8818878279,landmark-unique,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+8047369079,landmark-unique,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+3150148978,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+4097069082,landmark-unique,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+5275238699,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+6976784819,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+230914312,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+9533668246,landmark-unique,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+9936752400,landmark-unique,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+1866132720,image-alt,Syntax,5,5,Original violation was not fixed,,True
+3787975237,image-alt,Syntax,5,5,Original violation was not fixed,,True
+7908444877,image-alt,Syntax,5,5,Original violation was not fixed,,True
+2656435105,image-alt,Syntax,5,5,Original violation was not fixed,,True
+128813600,image-alt,Syntax,5,5,Original violation was not fixed,,True
+1344325832,image-alt,Syntax,5,5,Original violation was not fixed,,True
+9915679548,image-alt,Syntax,5,5,Original violation was not fixed,,True
+9936752400,image-alt,Syntax,5,5,Original violation was not fixed,,True
+9503543617,image-alt,Syntax,5,5,Original violation was not fixed,,True
+4365991990,image-alt,Syntax,5,5,Original violation was not fixed,,True
+230914312,image-alt,Syntax,5,5,Original violation was not fixed,,True
+4022664468,image-alt,Syntax,5,5,Original violation was not fixed,,True
+4872839958,heading-order,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+3377503893,meta-viewport,Layout,5,5,Original violation was not fixed,,True
+6153424620,aria-required-parent,Syntax,5,5,Original violation was not fixed,,True
+2656435105,listitem,Syntax,4,4,Original violation was not fixed,,True
+4411029274,html-has-lang,Syntax,4,4,Original violation was not fixed,,True
+2542497289,image-redundant-alt,Syntax,2,2,"CHECKS, Violation ID not found in old violations",,False
+1041759486,aria-allowed-attr,Syntax,5,5,Original violation was not fixed,,True
+3131917710,landmark-banner-is-top-level,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+3131917710,landmark-no-duplicate-banner,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+499022650,aria-dialog-name,Syntax,4,4,Original violation was not fixed,,True
+5794675406,empty-heading,Syntax,2,2,Original violation was not fixed,,True
+8613910382,landmark-no-duplicate-contentinfo,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+5351185237,aria-valid-attr-value,Syntax,5,5,Original violation was not fixed,,True
+3787975237,duplicate-id-active,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+944160244,duplicate-id-aria,Syntax,5,5,"CHECKS, Violation ID not found in old violations",,False
+6153424620,aria-required-children,Syntax,5,5,Original violation was not fixed,,True
+2103007653,select-name,Syntax,5,5,Original violation was not fixed,,True
+6465448582,svg-img-alt,Syntax,4,4,Original violation was not fixed,,True
+128813600,aria-allowed-role,Syntax,2,2,Original violation was not fixed,,True
+9394068939,aria-input-field-name,Syntax,4,4,Original violation was not fixed,,True
+9394068939,presentation-role-conflict,Syntax,2,2,Original violation was not fixed,,True
+4085447448,landmark-main-is-top-level,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+4085447448,landmark-no-duplicate-main,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+944160244,label-title-only,Syntax,4,4,Original violation was not fixed,,True
+944160244,nested-interactive,Syntax,4,4,Original violation was not fixed,,True
+340545659,color-contrast,Layout,4,0,"CHECKS, Violation ID not found in old violations",,False
+1746488226,landmark-contentinfo-is-top-level,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+5511408010,aria-command-name,Syntax,4,4,Original violation was not fixed,,True
+4411029274,document-title,Syntax,4,4,Original violation was not fixed,,True
+7908444877,aria-hidden-focus,Syntax,4,4,Original violation was not fixed,,True
+4925950366,html-lang-valid,Syntax,4,4,Original violation was not fixed,,True
+2647735504,tabindex,Syntax,4,4,Original violation was not fixed,,True
+3701517235,button-name,Syntax,5,5,Original violation was not fixed,,True
+5921955571,meta-viewport-large,Layout,2,2,Original violation was not fixed,,True
+9533668246,landmark-complementary-is-top-level,Syntax,3,0,"CHECKS, Violation ID not found in old violations",,False
+7750001119,input-button-name,Syntax,5,5,Original violation was not fixed,,True
+5117799549,label,Syntax,5,5,Original violation was not fixed,,True
+2647735504,role-img-alt,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+841418439,aria-toggle-field-name,Syntax,4,4,Original violation was not fixed,,True
+4365991990,aria-required-attr,Syntax,5,5,Original violation was not fixed,,True
+3805747062,valid-lang,Syntax,4,4,Original violation was not fixed,,True
+1344325832,scrollable-region-focusable,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+8047369079,frame-title-unique,Syntax,4,4,"CHECKS, Violation ID not found in old violations","Page.evaluate: Error: allowedOrigins value ""null"" is not a valid origin
+    at <anonymous>:12:81643
+    at Array.forEach",False
+5224083866,td-headers-attr,Syntax,4,4,Original violation was not fixed,,True
+7169554469,aria-roles,Syntax,5,0,"CHECKS, Violation ID not found in old violations",,True
+5964897764,meta-refresh,Syntax,5,5,Original violation was not fixed,,True
+5627798358,aria-valid-attr,Syntax,5,5,Original violation was not fixed,,True
+4244958066,summary-name,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+1253615845,link-in-text-block,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+1105435317,th-has-data-cells,Syntax,4,0 CHECK MANUALLY,"CHECKS, Violation ID not found in old violations",,False
+3563193797,input-image-alt,Syntax,5,5,Original violation was not fixed,,True
+4374409465,aria-text,Syntax,4,4,Original violation was not fixed,,True
+5151103662,aria-hidden-body,Syntax,5,5,Original violation was not fixed,,False
+8589605512,frame-focusable-content,Syntax,4,0,"CHECKS, Violation ID not found in old violations","Page.evaluate: Error: allowedOrigins value ""null"" is not a valid origin
+    at <anonymous>:12:81643
+    at Array.forEach",False
+3101899065,aria-conditional-attr,Syntax,4,0 CHECK MANUALLY,"CHECKS, Violation ID not found in old violations",,False
+3871549955,area-alt,Syntax,5,0,"CHECKS, Violation ID not found in old violations",,False
+1266621207,object-alt,Syntax,4,4,Original violation was not fixed,,True
+3962772074,bypass,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+3101899065,aria-prohibited-attr,Syntax,4,4,Original violation was not fixed,,False
+6570560458,video-caption,Syntax,5,5,"CHECKS, Violation ID not found in old violations",,False
+2344724610,aria-deprecated-role,Syntax,2,0,"CHECKS, Violation ID not found in old violations",,False
+3978893713,no-autoplay-audio,Syntax,3,3,"CHECKS, Violation ID not found in old violations",,False
+8352230246,html-xml-lang-mismatch,Syntax,3,3,Original violation was not fixed,,True
+37517988,form-field-multiple-labels,Syntax,3,0 CHECK MANUALLY,"CHECKS, Violation ID not found in old violations",,False
+7965215914,aria-tooltip-name,Syntax,4,4,Original violation was not fixed,,True
+111849147,aria-treeitem-name,Syntax,4,4,Original violation was not fixed,,True
+4643564980,aria-braille-equivalent,Syntax,4,0,"CHECKS, Violation ID not found in old violations",,False
+581517740,target-size,Layout,4,4,"CHECKS, Violation ID not found in old violations",,False
+853326546,aria-meter-name,Syntax,4,4,Original violation was not fixed,,True
+1161701424,accesskeys,Syntax,4,4,"CHECKS, Violation ID not found in old violations",,False
+9364906934,aria-progressbar-name,Syntax,4,4,Original violation was not fixed,,True
+6153424620,autocomplete-valid,Syntax,4,4,Original violation was not fixed,,True
+9364906934,aria-roledescription,Syntax,4,4,Original violation was not fixed,,True

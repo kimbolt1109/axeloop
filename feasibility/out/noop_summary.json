@@ -1,0 +1,22 @@
+{
+ "what": "AccessGuru syntax/layout scorer port (S71 logic), filtered_response = unchanged snippet (no-op), axe-core 4.4.1 local, network blocked",
+ "rows": 250,
+ "I_aggregate_eq2": 0.0908,
+ "mean_per_row_relative_decrease": 0.096,
+ "rows_new_score_zero": 24,
+ "rows_rule_fires_on_snippet_branch": 185,
+ "rows_heuristic_branch": 65,
+ "axe_errors": 2,
+ "by_category": {
+  "Layout": {
+   "n": 55,
+   "I": 0.0183,
+   "zero": 1
+  },
+  "Syntax": {
+   "n": 195,
+   "I": 0.1144,
+   "zero": 23
+  }
+ }
+}

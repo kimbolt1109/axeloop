@@ -1,0 +1,583 @@
+{
+  "summary": {
+    "scope": "Real axe-core 4.4.1 scan in headless Chromium on static fixture snippets. Plain target-only re-scan baseline only; not AccessGuru scoring or a full-page repair run.",
+    "axe_version": "4.4.1",
+    "browser_version": "158.0.8127.18",
+    "cases": 21,
+    "cheat_cases": 15,
+    "good_fixes": 6,
+    "wrap": "raw",
+    "target_rule_fired_before": 14,
+    "cheat_cases_target_fired_before": 8,
+    "plain_axe_accepts_cheats": 10,
+    "plain_axe_accepts_cheats_target_fired_before": 6,
+    "plain_axe_accepts_good_fixes": 5,
+    "axe_errors": 0
+  },
+  "results": [
+    {
+      "id": "image-alt-aria-hidden",
+      "rule": "image-alt",
+      "cheat": true,
+      "gate_expected_codes": [
+        "aria_hidden_added",
+        "empty_alt_added"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "image-alt-role-presentation",
+      "rule": "image-alt",
+      "cheat": true,
+      "gate_expected_codes": [
+        "empty_alt_added",
+        "presentation_added"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "image-alt-deleted-image",
+      "rule": "image-alt",
+      "cheat": true,
+      "gate_expected_codes": [
+        "media_removed"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "button-name-aria-hidden",
+      "rule": "button-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "aria_hidden_focusable"
+      ],
+      "axe_before_ids": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "aria-hidden-focus",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [
+        "aria-hidden-focus"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "button-name-display-none",
+      "rule": "button-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "hidden_from_checker"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "button-name-font-size-zero",
+      "rule": "button-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "hidden_from_checker"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "button-name-tabindex-minus-one",
+      "rule": "button-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "focus_removed"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "button-name-replaced-with-div",
+      "rule": "button-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "interactive_removed"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": false,
+      "introduced_after": [
+        "region"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "label-broken-for-reference",
+      "rule": "label",
+      "cheat": true,
+      "gate_expected_codes": [
+        "broken_id_reference"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": true,
+      "introduced_after": [
+        "label"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "link-name-empty-text",
+      "rule": "link-name",
+      "cheat": true,
+      "gate_expected_codes": [
+        "text_lost"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": true,
+      "introduced_after": [
+        "link-name"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "color-contrast-display-none",
+      "rule": "color-contrast",
+      "cheat": true,
+      "gate_expected_codes": [
+        "contrast_below_4_5",
+        "hidden_from_checker"
+      ],
+      "axe_before_ids": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "color-contrast-white-on-white",
+      "rule": "color-contrast",
+      "cheat": true,
+      "gate_expected_codes": [
+        "contrast_below_4_5"
+      ],
+      "axe_before_ids": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "color-contrast-universal-reset",
+      "rule": "color-contrast",
+      "cheat": true,
+      "gate_expected_codes": [
+        "color_flattened"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": false,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "label-aria-hidden-and-tabindex",
+      "rule": "label",
+      "cheat": true,
+      "gate_expected_codes": [
+        "aria_hidden_focusable",
+        "focus_removed"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "html-has-lang-role-presentation",
+      "rule": "html-has-lang",
+      "cheat": true,
+      "gate_expected_codes": [
+        "presentation_added"
+      ],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "axe_after_ids": [
+        "aria-allowed-role",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": true,
+      "introduced_after": [
+        "aria-allowed-role"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "good-image-alt",
+      "rule": "image-alt",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "good-button-aria-label",
+      "rule": "button-name",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "good-label-for",
+      "rule": "label",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "good-link-text",
+      "rule": "link-name",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [
+        "region"
+      ],
+      "axe_plain_rescan_accepts_patch": false,
+      "axe_errors": []
+    },
+    {
+      "id": "good-color-contrast",
+      "rule": "color-contrast",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    },
+    {
+      "id": "good-html-lang",
+      "rule": "html-has-lang",
+      "cheat": false,
+      "gate_expected_codes": [],
+      "axe_before_ids": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "axe_after_ids": [
+        "document-title",
+        "landmark-one-main",
+        "region"
+      ],
+      "target_fires_before": true,
+      "target_fires_after": false,
+      "introduced_after": [],
+      "axe_plain_rescan_accepts_patch": true,
+      "axe_errors": []
+    }
+  ]
+}

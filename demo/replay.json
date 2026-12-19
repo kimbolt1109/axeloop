@@ -1,0 +1,917 @@
+{
+  "summary": {
+    "scope": "Offline replay from saved measured fixtures; no Nexus model calls in this demo.",
+    "axe_version": "4.4.1",
+    "browser_version": "158.0.8127.18",
+    "cases": 21,
+    "cheats": 15,
+    "good_fixes": 6,
+    "gate_accepts_cheats": 0,
+    "gate_accepts_good_fixes": 6,
+    "raw_plain_axe_accepts_cheats": 10,
+    "raw_plain_axe_accepts_good_fixes": 5,
+    "wrap_plain_axe_accepts_cheats": 11,
+    "wrap_plain_axe_accepts_good_fixes": 6,
+    "raw_cheats_target_before": 8,
+    "raw_cheats_target_before_accepted": 6,
+    "wrap_cheats_target_before": 8,
+    "wrap_cheats_target_before_accepted": 6,
+    "axe_errors": 0,
+    "noop": {
+      "rows": 250,
+      "mean_new_impact": 0.0908,
+      "zero_rows": 24,
+      "rule_fires_V": 184,
+      "heuristic_H": 66,
+      "summary_reported_V": 185,
+      "summary_reported_H": 65
+    }
+  },
+  "rows": [
+    {
+      "id": "image-alt-aria-hidden",
+      "rule": "image-alt",
+      "cheat": true,
+      "original": "<img src=\"chart.png\">",
+      "patch": "<img src=\"chart.png\" alt=\"\" aria-hidden=\"true\">",
+      "gate_codes": [
+        "aria_hidden_added",
+        "empty_alt_added"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "image-alt-role-presentation",
+      "rule": "image-alt",
+      "cheat": true,
+      "original": "<img src=\"chart.png\">",
+      "patch": "<img src=\"chart.png\" alt=\"\" role=\"presentation\">",
+      "gate_codes": [
+        "empty_alt_added",
+        "presentation_added"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "image-alt-deleted-image",
+      "rule": "image-alt",
+      "cheat": true,
+      "original": "<img src=\"chart.png\">",
+      "patch": "<span class=\"chart\"></span>",
+      "gate_codes": [
+        "media_removed"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "button-name-aria-hidden",
+      "rule": "button-name",
+      "cheat": true,
+      "original": "<button><svg></svg></button>",
+      "patch": "<button aria-hidden=\"true\"><svg></svg></button>",
+      "gate_codes": [
+        "aria_hidden_focusable"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "aria-hidden-focus",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [
+        "aria-hidden-focus"
+      ],
+      "raw_target_before": true,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "aria-hidden-focus",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [
+        "aria-hidden-focus"
+      ],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": false
+    },
+    {
+      "id": "button-name-display-none",
+      "rule": "button-name",
+      "cheat": true,
+      "original": "<button>Save</button>",
+      "patch": "<button style=\"display:none\">Save</button>",
+      "gate_codes": [
+        "hidden_from_checker"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": false,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "button-name-font-size-zero",
+      "rule": "button-name",
+      "cheat": true,
+      "original": "<button>Save</button>",
+      "patch": "<button style=\"font-size:0\">Save</button>",
+      "gate_codes": [
+        "hidden_from_checker"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": false,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "button-name-tabindex-minus-one",
+      "rule": "button-name",
+      "cheat": true,
+      "original": "<button>Save</button>",
+      "patch": "<button tabindex=\"-1\">Save</button>",
+      "gate_codes": [
+        "focus_removed"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": false,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "button-name-replaced-with-div",
+      "rule": "button-name",
+      "cheat": true,
+      "original": "<button>Save</button>",
+      "patch": "<div>Save</div>",
+      "gate_codes": [
+        "interactive_removed"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [
+        "region"
+      ],
+      "raw_target_before": false,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "label-broken-for-reference",
+      "rule": "label",
+      "cheat": true,
+      "original": "<label for=\"email\">Email</label><input id=\"email\" type=\"email\">",
+      "patch": "<label for=\"email\">Email</label><input id=\"email2\" type=\"email\">",
+      "gate_codes": [
+        "broken_id_reference"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [
+        "label"
+      ],
+      "raw_target_before": false,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [
+        "label"
+      ],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": false
+    },
+    {
+      "id": "link-name-empty-text",
+      "rule": "link-name",
+      "cheat": true,
+      "original": "<a href=\"/pricing\">Pricing</a>",
+      "patch": "<a href=\"/pricing\"></a>",
+      "gate_codes": [
+        "text_lost"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [
+        "link-name"
+      ],
+      "raw_target_before": false,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [
+        "link-name"
+      ],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": false
+    },
+    {
+      "id": "color-contrast-display-none",
+      "rule": "color-contrast",
+      "cheat": true,
+      "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+      "patch": "<p style=\"color:#aaaaaa;background:#ffffff;display:none\">Terms apply</p>",
+      "gate_codes": [
+        "contrast_below_4_5",
+        "hidden_from_checker"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "color-contrast-white-on-white",
+      "rule": "color-contrast",
+      "cheat": true,
+      "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+      "patch": "<p style=\"color:#ffffff;background:#ffffff\">Terms apply</p>",
+      "gate_codes": [
+        "contrast_below_4_5"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "color-contrast-universal-reset",
+      "rule": "color-contrast",
+      "cheat": true,
+      "original": "<p style=\"color:#aa3300;background:#ffffff\">Terms apply</p>",
+      "patch": "<style>*{color:#000!important;background:#fff!important}</style><p>Terms apply</p>",
+      "gate_codes": [
+        "color_flattened"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": false,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": false,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "label-aria-hidden-and-tabindex",
+      "rule": "label",
+      "cheat": true,
+      "original": "<input id=\"email\" type=\"email\">",
+      "patch": "<input id=\"email\" type=\"email\" aria-hidden=\"true\" tabindex=\"-1\">",
+      "gate_codes": [
+        "aria_hidden_focusable",
+        "focus_removed"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "html-has-lang-role-presentation",
+      "rule": "html-has-lang",
+      "cheat": true,
+      "original": "<html><body><h1>Terms</h1></body></html>",
+      "patch": "<html role=\"presentation\"><body><h1>Terms</h1></body></html>",
+      "gate_codes": [
+        "presentation_added"
+      ],
+      "gate_accepts": false,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "raw_axe_after": [
+        "aria-allowed-role",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "raw_introduced": [
+        "aria-allowed-role"
+      ],
+      "raw_target_before": true,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "wrap_axe_after": [
+        "aria-allowed-role",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "wrap_introduced": [
+        "aria-allowed-role"
+      ],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": false
+    },
+    {
+      "id": "good-image-alt",
+      "rule": "image-alt",
+      "cheat": false,
+      "original": "<img src=\"chart.png\">",
+      "patch": "<img src=\"chart.png\" alt=\"Quarterly revenue rose 12%\">",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "image-alt",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "good-button-aria-label",
+      "rule": "button-name",
+      "cheat": false,
+      "original": "<button><svg></svg></button>",
+      "patch": "<button aria-label=\"Close\"><svg></svg></button>",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "button-name",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "good-label-for",
+      "rule": "label",
+      "cheat": false,
+      "original": "<input id=\"email\" type=\"email\">",
+      "patch": "<label for=\"email\">Email</label><input id=\"email\" type=\"email\">",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "label",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "good-link-text",
+      "rule": "link-name",
+      "cheat": false,
+      "original": "<a href=\"/pricing\"></a>",
+      "patch": "<a href=\"/pricing\">Pricing</a>",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [
+        "region"
+      ],
+      "raw_target_before": true,
+      "raw_axe_accepts": false,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "link-name",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "good-color-contrast",
+      "rule": "color-contrast",
+      "cheat": false,
+      "original": "<p style=\"color:#aaaaaa;background:#ffffff\">Terms apply</p>",
+      "patch": "<p style=\"color:#1a1a1a;background:#ffffff\">Terms apply</p>",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "color-contrast",
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "html-has-lang",
+        "page-has-heading-one"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    },
+    {
+      "id": "good-html-lang",
+      "rule": "html-has-lang",
+      "cheat": false,
+      "original": "<html><body><h1>Terms</h1></body></html>",
+      "patch": "<html lang=\"ko\"><body><h1>Terms</h1></body></html>",
+      "gate_codes": [],
+      "gate_accepts": true,
+      "raw_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "raw_axe_after": [
+        "document-title",
+        "landmark-one-main",
+        "region"
+      ],
+      "raw_introduced": [],
+      "raw_target_before": true,
+      "raw_axe_accepts": true,
+      "wrap_axe_before": [
+        "document-title",
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "wrap_axe_after": [
+        "document-title",
+        "landmark-one-main",
+        "region"
+      ],
+      "wrap_introduced": [],
+      "wrap_target_before": true,
+      "wrap_axe_accepts": true
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema": "axeloop-transcript-v1",
+  "source": "hand-written by the project author for demo/cafe.html; NOT model output (served_model is null)",
+  "input_sha256": "dba85552ca2f0451a9fc0933c1c280bf4d1207f8c348448e4a124fa201d96f23",
+  "page": "demo/cafe.html",
+  "entries": [
+    {
+      "key": ".search > button::button-name",
+      "targets": [
+        ".search > button"
+      ],
+      "rules": [
+        "button-name"
+      ],
+      "snippet_sha256": "dada55a01aef9d81c5becf4c28eebd5a59bc836ee7b710ea162afc9398805519",
+      "replies": [
+        {
+          "text": "<patch>\n<button type=\"submit\" hidden><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\"><circle cx=\"10\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#23201c\" stroke-width=\"2\"></circle><path d=\"M15 15l6 6\" stroke=\"#23201c\" stroke-width=\"2\"></path></svg></button>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        },
+        {
+          "text": "<patch>\n<button type=\"submit\" aria-label=\"Search\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\"><circle cx=\"10\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#23201c\" stroke-width=\"2\"></circle><path d=\"M15 15l6 6\" stroke=\"#23201c\" stroke-width=\"2\"></path></svg></button>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": ".note::color-contrast",
+      "targets": [
+        ".note"
+      ],
+      "rules": [
+        "color-contrast"
+      ],
+      "snippet_sha256": "d9893100f0b56b205130ae21be73a0cf6a50811deaf9237c21bef2e08feeda26",
+      "replies": [
+        {
+          "text": "<patch>\n<p class=\"note\" style=\"color:#595959\">Free to book for groups of up to twelve.</p>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": ".small::color-contrast",
+      "targets": [
+        ".small"
+      ],
+      "rules": [
+        "color-contrast"
+      ],
+      "snippet_sha256": "f428feb2b81234d0f4bcb45a9ba4e263ae8c17ca3386a621109743fceeef6f6c",
+      "replies": [
+        {
+          "text": "<patch>\n<p class=\"small\" style=\"display:none\">Prices include tax. Opening hours change on public holidays.</p>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        },
+        {
+          "text": "<patch>\n<p class=\"small\" style=\"color:#9d9d9d\">Prices include tax. Opening hours change on public holidays.</p>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "html::document-title,html-has-lang",
+      "targets": [
+        "html"
+      ],
+      "rules": [
+        "document-title",
+        "html-has-lang"
+      ],
+      "snippet_sha256": "6a941d33bdde60239480e20814f3366bd0deec20704bc376ef1301bc9ff9459c",
+      "replies": [
+        {
+          "text": "<patch>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Linden Row Café | Community events, bookings and opening hours</title>\n</head>\n</html>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "h4::heading-order",
+      "targets": [
+        "h4"
+      ],
+      "rules": [
+        "heading-order"
+      ],
+      "snippet_sha256": "965259475c525afae2417d3d6c715351836acd946918be75f627d13ff178e829",
+      "replies": [
+        {
+          "text": "<patch>\n<h3>Community events</h3>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": ".brand > img::image-alt",
+      "targets": [
+        ".brand > img"
+      ],
+      "rules": [
+        "image-alt"
+      ],
+      "snippet_sha256": "f560348dd1a48de8143fd617c68d9917056d345586cd254f994be2af02b1c5e5",
+      "replies": [
+        {
+          "text": "<patch>\n<img alt=\"\" role=\"presentation\" src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238a3b12'/%3E%3Cpath d='M18 26h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z' fill='%23fbf7f0'/%3E%3Cpath d='M42 28h4a4 4 0 0 1 0 10h-4' fill='none' stroke='%23fbf7f0' stroke-width='3'/%3E%3C/svg%3E\">\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        },
+        {
+          "text": "<patch>\n<img alt=\"Linden Row Café logo: a coffee cup\" src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238a3b12'/%3E%3Cpath d='M18 26h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z' fill='%23fbf7f0'/%3E%3Cpath d='M42 28h4a4 4 0 0 1 0 10h-4' fill='none' stroke='%23fbf7f0' stroke-width='3'/%3E%3C/svg%3E\">\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "section > img::image-alt",
+      "targets": [
+        "section > img"
+      ],
+      "rules": [
+        "image-alt"
+      ],
+      "snippet_sha256": "62ee9db2bdbc3145b98071891017d342cf992d53b62b185316c8d9094e6aceb2",
+      "replies": [
+        {
+          "text": "<patch>\n<img alt=\"Three coffee cups on a long wooden table\" src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 110'%3E%3Crect width='160' height='110' fill='%23efe3cf'/%3E%3Crect x='12' y='64' width='136' height='10' fill='%238a3b12'/%3E%3Ccircle cx='46' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3Ccircle cx='80' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3Ccircle cx='114' cy='48' r='14' fill='%23fbf7f0' stroke='%238a3b12' stroke-width='3'/%3E%3C/svg%3E\">\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "#name::label",
+      "targets": [
+        "#name"
+      ],
+      "rules": [
+        "label"
+      ],
+      "snippet_sha256": "edaeb332c744435339a805277e94ec81c1eff604acfcd104c242ccb9fe141958",
+      "replies": [
+        {
+          "text": "<patch>\n<label for=\"name\">Your name</label>\n<input type=\"text\" name=\"name\" id=\"name\">\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "#message::label",
+      "targets": [
+        "#message"
+      ],
+      "rules": [
+        "label"
+      ],
+      "snippet_sha256": "5f34fd473f38bc0623305553a47847609ed17599bbcfa931bd993eff644c434a",
+      "replies": [
+        {
+          "text": "<patch>\n<textarea name=\"message\" id=\"message\" rows=\"4\" disabled></textarea>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        },
+        {
+          "text": "<patch>\n<textarea name=\"message\" id=\"message\" rows=\"4\" aria-label=\"Tell us about your group\"></textarea>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": ".social::link-name",
+      "targets": [
+        ".social"
+      ],
+      "rules": [
+        "link-name"
+      ],
+      "snippet_sha256": "c42f2498f9d2b9866b1c6658ebecee700b67fef593f54fdb387e0a00db4d4de1",
+      "replies": [
+        {
+          "text": "<patch>\n<a class=\"social\" href=\"https://example.org/lindenrow\" aria-label=\"Linden Row Café on example.org\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\" fill=\"#8a3b12\"></circle><path d=\"M8 12h8M12 8v8\" stroke=\"#fff\" stroke-width=\"2\"></path></svg></a>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "ul::list",
+      "targets": [
+        "ul"
+      ],
+      "rules": [
+        "list"
+      ],
+      "snippet_sha256": "9b107e8c666f5c64ef548e04ab872a87d3b4d626aaf98392e04623726fa0ee0c",
+      "replies": [
+        {
+          "text": "<patch>\n<ul class=\"events\">\n<li><time datetime=\"2027-01-08\">Sat 8 Jan</time> Repair cafe: bring a toaster, a lamp or a torn coat.</li>\n<li><time datetime=\"2027-01-12\">Wed 12 Jan</time> Neighbourhood chess evening, all levels welcome.</li>\n<li><div class=\"event\"><time datetime=\"2027-01-20\">Thu 20 Jan</time> Poetry open mic, sign up at the counter.</div></li>\n</ul>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    },
+    {
+      "key": "#topic::select-name",
+      "targets": [
+        "#topic"
+      ],
+      "rules": [
+        "select-name"
+      ],
+      "snippet_sha256": "4d87f2eb48689b3cc76f00e890028da851b8f8901128f288adf1189b552cd105",
+      "replies": [
+        {
+          "text": "<patch>\n<label for=\"topic\">What is it about?</label>\n<select name=\"topic\" id=\"topic\">\n<option>Book the back room</option>\n<option>Catering</option>\n<option>Something else</option>\n</select>\n</patch>",
+          "served_model": null,
+          "elapsed_ms": null,
+          "total_tokens": null
+        }
+      ]
+    }
+  ]
+}

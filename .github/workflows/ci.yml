@@ -1,0 +1,30 @@
+name: offline tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Offline test suite (no key, no network beyond the local stubs)
+        env:
+          PYTHONUTF8: "1"
+        run: python -m unittest discover -s axeloop/tests -p "test_*.py" -v
+      - name: Fixture loop still rejects every cheat and accepts every honest fix
+        env:
+          PYTHONUTF8: "1"
+        run: python -m axeloop.run --mode fixture --out results/ci_fixture_run.json
+      - name: Page mode replay on the demo page
+        env:
+          PYTHONUTF8: "1"
+        run: python -m axeloop.page --in demo/cafe.html --out results/ci_page_demo --mode replay

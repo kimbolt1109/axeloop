@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated results: the publishable copy of a live run is demo/live/
+results/*
+!results/.gitkeep
+# raw per-call logs, if you ever enable them, could hold prompts; never commit them
+results/live-*/raw/
+
+# editors, OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
