@@ -20,3 +20,8 @@ results/live-*/raw/
 .idea/
 .DS_Store
 Thumbs.db
+
+# agent and hook caches written into the working folder; never commit them
+.omc/
+.claude/
+.claude-flow/
